@@ -1,0 +1,4 @@
+interface:
+  display_name: "小林说外汇分析方法论"
+  short_description: "用因果链、资金流、仓位与政策反应解释和研判汇率波动"
+  default_prompt: "使用 $xiaolin-fx-analysis 分析指定汇率波动，建立证据链、竞争解释与情景结论，并按需更新历史数据库。"
