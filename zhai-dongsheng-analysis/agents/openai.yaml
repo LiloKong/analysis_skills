@@ -1,0 +1,4 @@
+interface:
+  display_name: "翟东升分析框架SKILL"
+  short_description: "用民本主义政治经济学拆解货币、产业、分配与大国博弈"
+  default_prompt: "使用 $zhai-dongsheng-analysis 分析指定的中国与全球政治经济问题，给出因果链、利益分配、竞争解释与情景判断。"
